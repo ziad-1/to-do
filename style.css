@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.leftSection{
+    .btns{
+        border-radius: 6px;
+        padding: 16px;
+        background-color: #F8F9FACC;
+        border: none;
+        text-align: left;
+        margin-left: 30px;
+        span{
+            font-weight: 500;
+            font-style: Medium;
+            font-size: 20px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+        }
+        &:hover{
+            background-color: #d5dbe034;
+            color: #1576D6;
+        }
+    }
+}
+
+.rightsection{
+    .addTask{
+        .inputDisc{
+            gap: 12px;
+            p{
+                font-family: Barlow;
+                font-weight: 600;
+                font-style: SemiBold;
+                font-size: 25px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                vertical-align: middle;
+                text-transform: capitalize;
+                margin-left: 42px;
+            }
+            input{
+                border-radius: 15px;
+                gap: 10px;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                padding-left: 16px;
+                border: 1px solid #BBD0FF;
+                margin-left: 42px;
+                margin-right: 50px;
+            }
+        }
+    }
+    .rightHead{
+
+        p{
+            font-weight: 600;
+            font-style: SemiBold;
+            font-size: 40px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            vertical-align: middle;
+            text-transform: capitalize;
+            margin-left: 42px;
+        }
+        button{
+            width: 134px;
+            height: 40px;
+            border-radius: 10px;
+            border-width: 1px;
+            justify-content: space-between;
+            border: 1px solid #00B4D8;
+            background-color : #FFFFFC;
+;
+            text-align: left;
+            position: relative;
+            margin-right: 50px;
+            span{
+                font-family: Barlow;
+                font-weight: 500;
+                font-style: Medium;
+                font-size: 16px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                vertical-align: middle;
+                text-transform: capitalize;
+                margin-left: 16px;
+            }
+            svg{
+                color: #00B4D8;
+                margin-left: 14px;
+            }
+        }
+    }
+}
+
+.task-list {
+    background-color: white;
+    .task {
+        display: flex;
+        align-items: center;
+        border-radius: 15px;
+        border: 0.5px solid #BBD0FF;
+        padding: 14px;
+        margin-left: 42px;
+        margin-right: 50px;
+        input {
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            border: 2px solid #00B4D8;
+            appearance: none;
+        }
+        input:checked {
+            background-color: #00bfff;
+        }
+        label {
+            flex-grow: 1;
+            font-size: 16px;
+            color: #333;
+        }
+    }
+}

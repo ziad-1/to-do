@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body class="col-12 d-flex">
+    <div class="leftSection col-4 d-flex flex-column mt-5 gap-1" >
+        <button class="btns"><span>all</span></button>
+        <button class="btns"><span>To-Do</span></button>
+        <button class="btns"><span>Completed</span></button>
+    </div>
+    <div class="rightsection col-8 mt-5 d-flex flex-column">
+        <div class="addTask col-12">
+            <div class="inputDisc col-12 d-flex flex-column">
+                <p>Add New Task</p>
+                <input id="newTask" class="col-11" type="text" placeholder="type new task here">
+            </div>
+        </div>
+        <div class="rightHead col-12 d-flex align-items-center justify-content-between mt-4">
+            <p>To-Do</p>
+            <button onclick="addNewTask()">
+                <span>Add Task</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                    <path fill="currentColor" d="M18 12.998h-5v5a1 1 0 0 1-2 0v-5H6a1 1 0 0 1 0-2h5v-5a1 1 0 0 1 2 0v5h5a1 1 0 0 1 0 2" />
+                </svg>
+            </button>
+        </div>
+        <div class="rightBody col-12">
+            <div class="task-list col-12 d-flex flex-column gap-2 mb-5">
+                <div class="task">
+                    <label for="task">Go for a Walk</label>
+                    <input type="checkbox" id="task1" checked>
+                </div>
+                <div class="task">
+                    <label for="task">Read a Book</label>
+                    <input type="checkbox" id="task2">
+                </div>
+                <div class="task">
+                    <label for="task">Try a New Recipe</label>
+                    <input type="checkbox" id="task3">
+                </div>
+                <div class="task">
+                    <label for="task">Practice Meditation or Mindfulness</label>
+                    <input type="checkbox" id="task4">
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js "></script>
+</body>
+</html>
